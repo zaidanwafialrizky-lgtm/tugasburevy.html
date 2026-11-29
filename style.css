@@ -1,0 +1,329 @@
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    display: block;
+    margin: auto;
+}
+
+body {
+    background-color: lightblue;
+    font-family: Arial, sans-serif;
+}
+
+.biodata-box {
+    width: 80%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.biodata-box h1,
+.biodata-box h2 {
+    text-align: center;
+}
+
+.biodata-box ul {
+    line-height: 1.8;
+}
+.education {
+    background-color: #f5f8ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.education h2 {
+    color: #101D35;
+    text-align: center;
+    font-size: 26px;
+}
+
+.education p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.navbar {
+    background-color: #101D35;
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 12px;
+}
+
+.navbar h2 {
+    margin: 0;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #eaf2ff;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.hero h1 {
+    color: #101D35;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.about {
+    background-color: #f5f8ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+}
+
+.about h2 {
+    color: #101D35;
+    text-align: center;
+    font-size: 26px;
+}
+
+.about p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* MY SKILLS */
+.skills {
+    background-color: #eaf2ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 700px;
+}
+
+.skills h2 {
+    text-align: center;
+    color: #101D35;
+    font-size: 26px;
+}
+
+.skills-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.skill-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.skill-card h3 {
+    color: #101D35;
+}
+
+.skill-card p {
+    color: #555;
+    line-height: 1.6;
+}
+/* MY PROJECTS */
+.projects {
+    background-color: #eaf2ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 700px;
+}
+
+.projects h2 {
+    text-align: center;
+    color: #101D35;
+    font-size: 26px;
+}
+
+.projects-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.project-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.project-card h3 {
+    color: #101D35;
+}
+
+.project-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+/* CONTACT ME */
+.contact {
+    background-color: #eaf2ff;
+    padding: 25px;
+    border-radius: 12px;
+    margin: 30px auto;
+    width: 80%;
+    max-width: 700px;
+}
+
+.contact h2 {
+    text-align: center;
+    color: #101D35;
+    font-size: 26px;
+}
+
+.contact p {
+    color: #555;
+    line-height: 1.6;
+    text-align: center;
+}
+
+.contact-info {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+/* HOVER EFFECT */
+.skill-card,
+.project-card,
+.education-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.education-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+/* ANIMASI SEDERHANA */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero,
+.about,
+.education,
+.skills,
+.projects,
+.contact {
+    animation: fadeIn 0.8s ease;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .biodata-box,
+    .skills,
+    .projects,
+    .contact {
+        width: 95%;
+        padding: 18px;
+    }
+
+    .skills-container,
+    .projects-container {
+        flex-direction: column;
+    }
+
+    .hero h1 {
+        font-size: 25px;
+    }
+}
+/* SMOOTH SCROLLING */
+html {
+    scroll-behavior: smooth;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #101D35;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
+
+.footer p {
+    margin: 5px;
+    font-size: 14px;
+}
+/* FINAL POLISH */
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+img {
+    max-width: 100%;
+}
